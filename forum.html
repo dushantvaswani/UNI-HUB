@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Uni-HIB Student Portal - Discussion Forum">
+    <title>Discussion Forum | Uni-HIB</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body data-page="forum">
+
+    <header class="topbar">
+        <a class="brand" href="index.html">
+            Uni-
+            <span>HIB</span>
+        </a>
+
+        <div class="top-actions">
+            <a href="login.html">Login</a>
+            <a class="btn" href="register.html">Register</a>
+        </div>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>Student Portal</h2>
+
+            <nav aria-label="Main navigation">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="about.html">About University</a>
+                <a class="nav-link" href="faculty.html">Faculty Profiles</a>
+                <a class="nav-link" href="contact.html">Contact Us</a>
+                <a class="nav-link" href="register.html">Registration</a>
+                <a class="nav-link" href="login.html">Login</a>
+                <a class="nav-link" href="dashboard.html">Student Dashboard</a>
+                <a class="nav-link" href="courses.html">Courses</a>
+                <a class="nav-link" href="timetable.html">Timetable</a>
+                <a class="nav-link" href="exams.html">Examination Schedule</a>
+                <a class="nav-link" href="library.html">Library</a>
+                <a class="nav-link" href="results.html">Results</a>
+                <a class="nav-link" href="assignments.html">Assignments</a>
+                <a class="nav-link" href="societies.html">Societies & Clubs</a>
+                <a class="nav-link" href="events.html">Campus Events</a>
+                <a class="nav-link" href="qr-generator.html">Event QR Generator</a>
+                <a class="nav-link" href="forum.html">Discussion Forum</a>
+                <a class="nav-link" href="announcements.html">Announcements</a>
+                <a class="nav-link" href="notifications.html">Notifications</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="welcome">
+                <div>
+                    <span class="eyebrow">UNI-HIB STUDENT PORTAL</span>
+                    <h1>Discussion Forum</h1>
+                    <p class="sub">Share a question or start a helpful student discussion.</p>
+                </div>
+            </header>
+
+            <section class="card">
+                <form id="postForm">
+                    <label>
+                        Your post
+                        <textarea name="post" maxlength="500" required placeholder="Ask a question or share an idea..."></textarea>
+                    </label>
+
+                    <button>Publish post</button>
+                </form>
+            </section>
+
+            <section class="section-head">
+                <h2>Recent discussions</h2>
+            </section>
+
+            <div class="card" id="posts">
+
+                <article class="chat-post">
+                    <strong>Ayesha</strong>
+                    <p>Does anyone have tips for preparing for the programming quiz?</p>
+                </article>
+
+                <article class="chat-post">
+                    <strong>Hamza</strong>
+                    <p>The library has some useful calculus references.</p>
+                </article>
+
+            </div>
+
+            <footer class="footer">
+                © 2026 Uni-HIB Student Portal · Academic information shown here is sample data.
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>
