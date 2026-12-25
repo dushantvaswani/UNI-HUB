@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Generate downloadable QR codes for UniHub campus events.">
+  <title>Event QR Generator | UniHub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="js/qr-generator.js" defer></script>
+</head>
+<body data-page="qr-generator">
+  <header class="topbar">
+    <a class="brand" href="index.html">Uni<span>Hub</span></a>
+    <div class="top-actions">
+      <a href="login.html">Login</a>
+      <a class="btn" href="register.html">Register</a>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Student Portal</h2>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About University</a>
+        <a class="nav-link" href="faculty.html">Faculty Profiles</a>
+        <a class="nav-link" href="contact.html">Contact Us</a>
+        <a class="nav-link" href="register.html">Registration</a>
+        <a class="nav-link" href="login.html">Login</a>
+        <a class="nav-link" href="admin-login.html">Admin Login</a>
+        <a class="nav-link" href="dashboard.html">Student Dashboard</a>
+        <a class="nav-link" href="courses.html">Courses</a>
+        <a class="nav-link" href="timetable.html">Timetable</a>
+        <a class="nav-link" href="exams.html">Examination Schedule</a>
+        <a class="nav-link" href="library.html">Library</a>
+        <a class="nav-link" href="results.html">Results</a>
+        <a class="nav-link" href="assignments.html">Assignments</a>
+        <a class="nav-link" href="societies.html">Societies &amp; Clubs</a>
+        <a class="nav-link" href="events.html">Campus Events</a>
+        <a class="nav-link" aria-current="page" href="qr-generator.html">Event QR Generator</a>
+        <a class="nav-link" href="forum.html">Discussion Forum</a>
+        <a class="nav-link" href="announcements.html">Announcements</a>
+        <a class="nav-link" href="notifications.html">Notifications</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <header class="welcome">
+        <div>
+          <span class="eyebrow">CAMPUS ACTIVITIES</span>
+          <h1>Event QR Generator</h1>
+          <p class="sub">Select a campus event to generate a QR code with its official event details.</p>
+        </div>
+      </header>
+      <section class="card form-card" style="max-width:900px">
+        <h2>Event details</h2>
+        <form id="qrForm">
+          <label for="eventSelect">
+            Choose a campus event
+            <select id="eventSelect" required>
+              <option value="">Select an event</option>
+              <option value="welcome-week">Welcome Week</option>
+              <option value="technology-exhibition">Technology Exhibition</option>
+              <option value="sports-day">Sports Day</option>
+            </select>
+          </label>
+          <div class="form-grid">
+            <label class="full" for="eventName">
+              Event name
+              <input id="eventName" type="text" readonly required>
+            </label>
+            <label for="eventDate">
+              Event date
+              <input id="eventDate" type="text" value="Select an event" readonly>
+            </label>
+            <label for="eventVenue">
+              Venue
+              <input id="eventVenue" type="text" readonly required>
+            </label>
+            <label class="full" for="eventInfo">
+              Event information
+              <textarea id="eventInfo" readonly></textarea>
+            </label>
+          </div>
+          <p class="muted">
+            Event name, date, venue and information are fixed. Students cannot edit official event details.
+          </p>
+          <button type="submit">Generate QR Code</button>
+          <button type="button" class="secondary" id="resetQr">Clear / New QR</button>
+        </form>
+      </section>
+      <section class="card" style="max-width:900px;margin-top:18px;text-align:center">
+        <h2>Your event QR code</h2>
+        <p class="muted" id="qrMessage">Choose an event and select Generate QR Code.</p>
+        <div
+          id="qrOutput"
+          aria-live="polite"
+          style="display:inline-flex;align-items:center;justify-content:center;min-width:220px;min-height:220px;padding:12px;background:#fff;border:1px dashed #cbd5e1;border-radius:12px"
+        ></div>
+        <div style="margin-top:16px">
+          <button type="button" id="downloadQr" disabled>Download QR as PNG</button>
+        </div>
+        <p class="muted" style="font-size:12px;margin-top:14px">
+          Scanning the code displays the selected campus event information.
+        </p>
+      </section>
+      <footer class="footer">
+        © 2026 UniHub Student Portal ·
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
